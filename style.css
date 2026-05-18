@@ -1,0 +1,443 @@
+/* ==================== RESET E CONFIGURAÇÕES GLOBAIS ==================== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ==================== VARIÁVEIS DE COR (CONTRASTE MELHORADO) ==================== */
+:root {
+  --bg-dark: #0a0c10;
+  --bg-light: #f5f7fc;
+  --surface-dark: #11161e;
+  --surface-light: #ffffff;
+  --card-dark: #1a1f2e;
+  --card-light: #ffffff;
+  --primary: #3b82f6;
+  --primary-hover: #2563eb;
+  --text-dark: #1e293b;
+  --text-light: #f1f5f9;
+  --text-muted-dark: #475569;
+  --text-muted-light: #64748b;
+  --border-dark: #334155;
+  --border-light: #e2e8f0;
+}
+
+/* ==================== MODO CLARO (PADRÃO) ==================== */
+body {
+  font-family: 'Inter', sans-serif;
+  background: linear-gradient(135deg, #f5f7fc 0%, #ffffff 100%);
+  color: #1e293b;
+  scroll-behavior: smooth;
+  transition: all 0.3s ease;
+}
+
+/* ==================== MODO ESCURO (TOGGLE) ==================== */
+body.dark-mode {
+  background: linear-gradient(135deg, #0a0c10 0%, #0f1219 100%);
+  color: #f1f5f9;
+}
+
+body.dark-mode .navbar {
+  background: rgba(10, 12, 16, 0.95);
+  border-bottom-color: rgba(59, 130, 246, 0.3);
+}
+
+body.dark-mode .tool-card {
+  background: #0f1722;
+  border-color: rgba(59, 130, 246, 0.2);
+}
+
+body.dark-mode .tool-card:hover {
+  background: #111b28;
+}
+
+body.dark-mode .contact-form,
+body.dark-mode .modal-content {
+  background: #0f1722;
+  border-color: #2d3a5e;
+  color: #f1f5f9;
+}
+
+body.dark-mode .form-control {
+  background: #1e293b;
+  border-color: #334155;
+  color: white;
+}
+
+body.dark-mode footer {
+  background: #05080c;
+}
+
+/* ==================== BARRA DE ROLAGEM ==================== */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #e2e8f0;
+}
+::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+  border-radius: 10px;
+}
+
+body.dark-mode ::-webkit-scrollbar-track {
+  background: #0f1219;
+}
+body.dark-mode ::-webkit-scrollbar-thumb {
+  background: #3b82f6;
+}
+
+/* ==================== BOTÃO TOGGLE MODO ESCURO/CLARO ==================== */
+.theme-toggle {
+  background: rgba(59, 130, 246, 0.15);
+  border: none;
+  border-radius: 50px;
+  padding: 8px 16px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  font-weight: 500;
+  transition: all 0.3s;
+  margin-left: 15px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #3b82f6;
+}
+
+.theme-toggle:hover {
+  background: rgba(59, 130, 246, 0.3);
+  transform: scale(1.05);
+}
+
+/* ==================== BARRA DE NAVEGAÇÃO ==================== */
+.navbar {
+  background: rgba(255, 255, 255, 0.95);
+  backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(59, 130, 246, 0.2);
+  padding: 0.8rem 0;
+  transition: all 0.3s;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+
+body.dark-mode .navbar {
+  background: rgba(10, 12, 16, 0.95);
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* Logo do site */
+.navbar-brand {
+  font-weight: 800;
+  font-size: 1.8rem;
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent !important;
+  letter-spacing: -0.5px;
+}
+
+.navbar-toggler-icon {
+  filter: invert(0);
+}
+
+body.dark-mode .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+/* Links de navegação */
+.nav-link {
+  font-weight: 600;
+  color: #1e293b !important;
+  margin: 0 0.2rem;
+  transition: 0.2s;
+  border-radius: 12px;
+}
+
+body.dark-mode .nav-link {
+  color: #cbd5e6 !important;
+}
+
+.nav-link:hover, .nav-link.active {
+  color: #3b82f6 !important;
+  background: rgba(59, 130, 246, 0.1);
+}
+
+/* ==================== SEÇÃO HERO ==================== */
+.hero {
+  background: linear-gradient(135deg, #e0f2fe 0%, #ffffff 50%, #f1f5f9 100%);
+  padding: 5rem 0 4rem;
+  border-bottom: 1px solid rgba(59, 130, 246, 0.3);
+}
+
+body.dark-mode .hero {
+  background: radial-gradient(circle at 20% 30%, #111a24, #07090e);
+  border-bottom-color: rgba(59, 130, 246, 0.3);
+}
+
+.hero h1 {
+  font-weight: 800;
+  font-size: 3rem;
+  background: linear-gradient(135deg, #1e40af, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+body.dark-mode .hero h1 {
+  background: linear-gradient(to right, #e0f2fe, #60a5fa);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.hero .lead {
+  color: #475569;
+  font-weight: 500;
+}
+
+body.dark-mode .hero .lead {
+  color: #b9c7d9;
+}
+
+/* ==================== BOTÃO PRINCIPAL ==================== */
+.btn-explore {
+  background: linear-gradient(95deg, #3b82f6, #2563eb);
+  border: none;
+  padding: 12px 32px;
+  border-radius: 40px;
+  font-weight: 600;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 8px 20px rgba(59, 130, 246, 0.3);
+  color: white;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.btn-explore:hover {
+  transform: translateY(-3px);
+  background: linear-gradient(95deg, #2563eb, #1d4ed8);
+  box-shadow: 0 15px 30px rgba(59, 130, 246, 0.5);
+  color: white;
+}
+
+/* ==================== BOTÃO COM BORDA ==================== */
+.btn-outline-glow {
+  border: 2px solid #3b82f6;
+  background: transparent;
+  color: #3b82f6;
+  transition: 0.25s;
+  font-weight: 600;
+}
+
+.btn-outline-glow:hover {
+  background: #3b82f6;
+  color: white;
+  box-shadow: 0 0 12px #3b82f6;
+}
+
+body.dark-mode .btn-outline-glow {
+  border-color: #60a5fa;
+  color: #60a5fa;
+}
+
+body.dark-mode .btn-outline-glow:hover {
+  background: #3b82f6;
+  color: white;
+}
+
+/* ==================== CARDS DAS FERRAMENTAS ==================== */
+.tool-card {
+  background: #ffffff;
+  border-radius: 32px;
+  border: 1px solid #e2e8f0;
+  transition: all 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+  padding: 1.8rem 1.5rem;
+  height: 100%;
+  cursor: pointer;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+body.dark-mode .tool-card {
+  background: #0f1722;
+  border-color: rgba(59, 130, 246, 0.2);
+  box-shadow: none;
+}
+
+.tool-card:hover {
+  transform: translateY(-8px);
+  border-color: #3b82f6;
+  box-shadow: 0 25px 35px -12px rgba(0, 0, 0, 0.15);
+  background: #f8fafc;
+}
+
+body.dark-mode .tool-card:hover {
+  border-color: rgba(59, 130, 246, 0.7);
+  box-shadow: 0 25px 35px -12px rgba(0, 0, 0, 0.6);
+  background: #111b28;
+}
+
+.card-icon {
+  font-size: 3rem;
+  background: linear-gradient(145deg, #e2e8f0, #f1f5f9);
+  width: 70px;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 25px;
+  margin-bottom: 1.5rem;
+  color: #3b82f6;
+  transition: 0.2s;
+}
+
+body.dark-mode .card-icon {
+  background: linear-gradient(145deg, #1f2a3e, #0f1420);
+  color: #60a5fa;
+}
+
+.tool-card h3 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  margin-bottom: 0.75rem;
+  color: #1e293b;
+}
+
+body.dark-mode .tool-card h3 {
+  color: #eef2ff;
+}
+
+.tool-card p {
+  color: #475569;
+  margin-bottom: 1.5rem;
+  font-weight: 500;
+}
+
+body.dark-mode .tool-card p {
+  color: #94a3b8;
+}
+
+/* ==================== MODAIS ==================== */
+.modal-content {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 28px;
+  color: #1e293b;
+}
+
+body.dark-mode .modal-content {
+  background: #0f1722;
+  border-color: #2d3a5e;
+  color: #eef2ff;
+}
+
+.modal-header {
+  border-bottom-color: #e2e8f0;
+}
+
+body.dark-mode .modal-header {
+  border-bottom-color: #2d3a5e;
+}
+
+.form-control, .form-control:focus {
+  background: #f8fafc;
+  border-color: #cbd5e1;
+  color: #1e293b;
+}
+
+body.dark-mode .form-control,
+body.dark-mode .form-control:focus {
+  background: #1e293b;
+  border-color: #334155;
+  color: white;
+}
+
+.form-control:focus {
+  box-shadow: 0 0 0 0.2rem rgba(59, 130, 246, 0.4);
+  border-color: #3b82f6;
+}
+
+/* ==================== FORMULÁRIO DE CONTACTO ==================== */
+.contact-form {
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.05);
+}
+
+body.dark-mode .contact-form {
+  background: #0f1722;
+  border-color: #1e2f42;
+  box-shadow: none;
+}
+
+/* ==================== RODAPÉ ==================== */
+footer {
+  background: #f1f5f9;
+  border-top: 1px solid #e2e8f0;
+}
+
+body.dark-mode footer {
+  background: #05080c;
+  border-top-color: #1e2a3a;
+}
+
+footer .text-muted {
+  color: #64748b !important;
+}
+
+body.dark-mode footer .text-muted {
+  color: #94a3b8 !important;
+}
+
+/* ==================== RESPONSIVIDADE ==================== */
+@media (max-width: 768px) {
+  .hero h1 {
+    font-size: 2.2rem;
+  }
+  .hero {
+    padding: 3rem 0 2.5rem;
+  }
+}
+
+/* ==================== TÍTULOS DE SEÇÃO ==================== */
+.section-title {
+  font-weight: 700;
+  position: relative;
+  display: inline-block;
+  color: #1e293b;
+}
+
+body.dark-mode .section-title {
+  color: #eef2ff;
+}
+
+.section-title:after {
+  content: '';
+  position: absolute;
+  bottom: -12px;
+  left: 0;
+  width: 60px;
+  height: 3px;
+  background: #3b82f6;
+  border-radius: 4px;
+}
+
+/* ==================== TEXTO COM GRADIENTE ==================== */
+.text-gradient {
+  background: linear-gradient(135deg, #3b82f6, #8b5cf6);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* ==================== ALERTAS ==================== */
+.alert-info {
+  background: #e0f2fe;
+  color: #0369a1;
+  border-color: #bae6fd;
+}
+
+body.dark-mode .alert-info {
+  background: #0c4a6e;
+  color: #e0f2fe;
+  border-color: #0284c7;
+}

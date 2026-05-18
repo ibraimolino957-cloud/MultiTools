@@ -1,0 +1,346 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>MultiTools | Ferramentas Inteligentes</title>
+  
+  <!-- Bootstrap 5 CSS + Ícones + Fontes do Google -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&display=swap" rel="stylesheet">
+  
+  <!-- Estilos personalizados -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ==================== BARRA DE NAVEGAÇÃO ==================== -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <!-- Logo do site -->
+      <a class="navbar-brand" href="#">MultiTools</a>
+      
+      <!-- Botão do menu mobile (hambúrguer) -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      
+      <!-- Botão para alternar modo claro/escuro -->
+      <button class="theme-toggle" id="themeToggle">
+        <i class="bi bi-moon-stars"></i> 
+        <span id="themeText">Modo Escuro</span>
+      </button>
+
+      <!-- Itens do menu de navegação -->
+      <div class="collapse navbar-collapse" id="navbarMain">
+        <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-2">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#ferramentas">Ferramentas</a></li>
+          <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==================== BANNER PRINCIPAL / HERO ==================== -->
+  <section id="home" class="hero">
+    <div class="container text-center">
+      <!-- Título principal -->
+      <h1 class="display-4 fw-bold mb-3">Ferramentas Inteligentes para Estudantes e TI</h1>
+      <!-- Subtítulo -->
+      <p class="lead mb-4">Ferramentas rápidas, modernas e gratuitas para produtividade e tecnologia.</p>
+      <!-- Botão de chamada para ação -->
+      <a href="#ferramentas" class="btn btn-explore btn-lg">Explorar Ferramentas <i class="bi bi-arrow-right-short ms-2"></i></a>
+    </div>
+  </section>
+
+  <!-- ==================== SEÇÃO DE FERRAMENTAS (CARDS) ==================== -->
+  <section id="ferramentas" class="py-5">
+    <div class="container py-4">
+      <!-- Cabeçalho da seção -->
+      <div class="text-center mb-5">
+        <h2 class="section-title display-6 fw-semibold">Ferramentas essenciais</h2>
+        <p class="text-muted mt-3">Clique em qualquer card e resolva suas tarefas em segundos</p>
+      </div>
+      
+      <!-- Grid de cards -->
+      <div class="row g-4">
+        
+        <!-- Card 1: Gerador de Senhas -->
+        <div class="col-md-6 col-lg-3">
+          <div class="tool-card" data-bs-toggle="modal" data-bs-target="#modalSenhas">
+            <div class="card-icon"><i class="bi bi-shield-lock-fill"></i></div>
+            <h3>Gerador de Senhas</h3>
+            <p>Crie senhas fortes e seguras com personalização total.</p>
+            <span class="btn btn-outline-glow rounded-pill px-4 py-2">Abrir <i class="bi bi-box-arrow-up-right ms-1"></i></span>
+          </div>
+        </div>
+        
+        <!-- Card 2: Calculadora de Média -->
+        <div class="col-md-6 col-lg-3">
+          <div class="tool-card" data-bs-toggle="modal" data-bs-target="#modalMedia">
+            <div class="card-icon"><i class="bi bi-calculator-fill"></i></div>
+            <h3>Calculadora de Média</h3>
+            <p>Calcule médias escolares ou acadêmicas rapidamente.</p>
+            <span class="btn btn-outline-glow rounded-pill px-4 py-2">Abrir <i class="bi bi-box-arrow-up-right ms-1"></i></span>
+          </div>
+        </div>
+        
+        <!-- Card 3: Contador de Palavras -->
+        <div class="col-md-6 col-lg-3">
+          <div class="tool-card" data-bs-toggle="modal" data-bs-target="#modalContador">
+            <div class="card-icon"><i class="bi bi-text-paragraph"></i></div>
+            <h3>Contador de Palavras</h3>
+            <p>Análise de texto: palavras, caracteres e linhas.</p>
+            <span class="btn btn-outline-glow rounded-pill px-4 py-2">Abrir <i class="bi bi-box-arrow-up-right ms-1"></i></span>
+          </div>
+        </div>
+        
+        <!-- Card 4: Calculadora IP -->
+        <div class="col-md-6 col-lg-3">
+          <div class="tool-card" data-bs-toggle="modal" data-bs-target="#modalIP">
+            <div class="card-icon"><i class="bi bi-wifi"></i></div>
+            <h3>Calculadora IP</h3>
+            <p>Informações de rede e análise CIDR simples.</p>
+            <span class="btn btn-outline-glow rounded-pill px-4 py-2">Abrir <i class="bi bi-box-arrow-up-right ms-1"></i></span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SEÇÃO SOBRE ==================== -->
+  <section id="sobre" class="py-5 bg-dark bg-opacity-25">
+    <div class="container">
+      <div class="row align-items-center">
+        <!-- Coluna da esquerda: texto -->
+        <div class="col-lg-6 mb-4 mb-lg-0">
+          <h2 class="display-6 fw-bold">✨ Tecnologia para o futuro</h2>
+          <p class="lead mt-3">MultiTools nasceu para simplificar o dia a dia de estudantes, desenvolvedores e profissionais de TI. Tudo grátis, código limpo e foco em performance.</p>
+          <p>Interface moderna, totalmente responsiva e com foco em usabilidade. Mantemos suas tarefas rápidas com ferramentas inteligentes em um só lugar.</p>
+          <!-- Lista de diferenciais -->
+          <div class="d-flex gap-3 mt-4">
+            <i class="bi bi-check-circle-fill text-primary"></i><span>100% gratuito</span>
+            <i class="bi bi-check-circle-fill text-primary"></i><span>Privacidade garantida</span>
+          </div>
+        </div>
+        
+        <!-- Coluna da direita: imagem ilustrativa -->
+        <div class="col-lg-6 text-center">
+          <img src="assets/images/illustration.svg" alt="Ilustração sobre" class="img-fluid rounded-4 shadow-lg" onerror="this.src='https://placehold.co/500x350/11161e/3b82f6?text=⚡+MultiTools+Cloud'">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== SEÇÃO DE CONTACTO ==================== -->
+  <section id="contacto" class="py-5">
+    <div class="container">
+      <!-- Cabeçalho da seção de contacto -->
+      <div class="text-center mb-5">
+        <h2 class="section-title display-6">Fale connosco</h2>
+        <p class="text-muted">Tem sugestões? Entre em contato e ajude a melhorar o MultiTools.</p>
+      </div>
+      
+      <!-- Formulário de contacto -->
+      <div class="row justify-content-center">
+        <div class="col-md-8 col-lg-6">
+          <form id="contactForm" class="p-4 rounded-4 contact-form">
+            <!-- Campo: Nome -->
+            <div class="mb-3">
+              <label class="form-label">Nome</label>
+              <input type="text" class="form-control" id="contactName" placeholder="Seu nome">
+            </div>
+            
+            <!-- Campo: Email -->
+            <div class="mb-3">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" id="contactEmail" placeholder="exemplo@dominio.com">
+            </div>
+            
+            <!-- Campo: Mensagem -->
+            <div class="mb-3">
+              <label class="form-label">Mensagem</label>
+              <textarea class="form-control" rows="3" id="contactMsg" placeholder="Sua ideia ou dúvida..."></textarea>
+            </div>
+            
+            <!-- Botão de envio -->
+            <div class="d-grid">
+              <button type="submit" class="btn btn-primary rounded-pill py-2">Enviar mensagem <i class="bi bi-send"></i></button>
+            </div>
+            
+            <!-- Feedback de envio -->
+            <div id="formFeedback" class="mt-3 small text-center"></div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== RODAPÉ ==================== -->
+  <footer class="pt-5 pb-4">
+    <div class="container">
+      <div class="row g-4">
+        <!-- Coluna 1: Logo e descrição -->
+        <div class="col-md-5">
+          <h4 class="fw-bold text-gradient">MultiTools</h4>
+          <p class="text-muted small">Ferramentas inteligentes para acelerar a sua produtividade. Feito com <i class="bi bi-heart-fill text-danger"></i> para estudantes e profissionais.</p>
+          <!-- Ícones sociais -->
+          <div class="d-flex gap-3 fs-5">
+            <i class="bi bi-github" style="cursor: pointer;"></i>
+            <i class="bi bi-twitter-x"></i>
+            <i class="bi bi-linkedin"></i>
+          </div>
+        </div>
+        
+        <!-- Coluna 2: Links de navegação -->
+        <div class="col-md-3">
+          <h6 class="fw-bold">Navegação</h6>
+          <ul class="list-unstyled">
+            <li><a href="#home" class="text-decoration-none text-muted">Home</a></li>
+            <li><a href="#ferramentas" class="text-decoration-none text-muted">Ferramentas</a></li>
+            <li><a href="#sobre" class="text-decoration-none text-muted">Sobre</a></li>
+          </ul>
+        </div>
+        
+        <!-- Coluna 3: Informações legais -->
+        <div class="col-md-4">
+          <h6 class="fw-bold">Legal</h6>
+          <p class="text-muted small">© 2025 MultiTools — código aberto, moderno e responsivo. Todos os dados são processados localmente.</p>
+        </div>
+      </div>
+      
+      <!-- Linha divisória e créditos finais -->
+      <hr class="opacity-25 mt-4">
+      <div class="text-center text-muted small">🚀 versão 2.0 • Sem rastreamento • 100% client-side</div>
+    </div>
+  </footer>
+
+  <!-- ==================== MODAIS DAS FERRAMENTAS ==================== -->
+
+  <!-- MODAL 1: GERADOR DE SENHAS -->
+  <div class="modal fade" id="modalSenhas" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <!-- Cabeçalho do modal -->
+        <div class="modal-header">
+          <h5 class="modal-title"><i class="bi bi-shield-lock-fill me-2"></i> Gerador de Senhas Fortes</h5>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <!-- Corpo do modal -->
+        <div class="modal-body">
+          <!-- Slider para escolher o comprimento da senha -->
+          <label class="form-label">Comprimento: <span id="lengthValue">12</span></label>
+          <input type="range" class="form-range" id="passLength" min="4" max="32" value="12">
+          
+          <!-- Opções de inclusão de caracteres -->
+          <div class="form-check mt-2">
+            <input class="form-check-input" type="checkbox" id="includeUpper" checked> <label class="form-check-label">Maiúsculas (A-Z)</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="includeNumbers" checked> <label class="form-check-label">Números (0-9)</label>
+          </div>
+          <div class="form-check">
+            <input class="form-check-input" type="checkbox" id="includeSymbols" checked> <label class="form-check-label">Símbolos (!@#$%&*)</label>
+          </div>
+          
+          <!-- Campo para exibir a senha gerada + botão copiar -->
+          <div class="input-group mt-3">
+            <input type="text" class="form-control" id="generatedPassword" readonly value="P@ssw0rd!23">
+            <button class="btn btn-outline-primary" id="copyPassBtn">Copiar</button>
+          </div>
+          
+          <!-- Botão para gerar nova senha -->
+          <button class="btn btn-primary w-100 mt-3" id="generateNewPass"><i class="bi bi-arrow-repeat"></i> Gerar nova senha</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 2: CALCULADORA DE MÉDIA -->
+  <div class="modal fade" id="modalMedia" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <!-- Cabeçalho do modal -->
+        <div class="modal-header">
+          <h5><i class="bi bi-calculator-fill"></i> Calculadora de Média</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <!-- Corpo do modal -->
+        <div class="modal-body">
+          <!-- Campo Nota 1 -->
+          <div class="mb-3"><label>Nota 1</label><input type="number" step="any" class="form-control" id="nota1" placeholder="0-20"></div>
+          <!-- Campo Nota 2 -->
+          <div class="mb-3"><label>Nota 2</label><input type="number" step="any" class="form-control" id="nota2" placeholder="0-20"></div>
+          <!-- Campo Nota 3 (opcional) -->
+          <div class="mb-3"><label>Nota 3 (opcional)</label><input type="number" step="any" class="form-control" id="nota3" placeholder="Opcional"></div>
+          <!-- Campo Peso -->
+          <div class="mb-3"><label>Peso (1 para média simples)</label><input type="number" step="any" class="form-control" id="pesoMedia" value="1" placeholder="Peso igual"></div>
+          <!-- Botão calcular -->
+          <button class="btn btn-primary w-100" id="calcMediaBtn">Calcular Média</button>
+          <!-- Resultado -->
+          <div class="alert alert-info mt-3 text-center" id="resultMedia" role="alert">Média: —</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 3: CONTADOR DE PALAVRAS -->
+  <div class="modal fade" id="modalContador" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <!-- Cabeçalho do modal -->
+        <div class="modal-header">
+          <h5><i class="bi bi-text-paragraph"></i> Contador de Palavras e Caracteres</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <!-- Corpo do modal -->
+        <div class="modal-body">
+          <!-- Área de texto para o usuário digitar -->
+          <textarea class="form-control" rows="5" id="textAreaCount" placeholder="Digite ou cole seu texto aqui..."></textarea>
+          <!-- Estatísticas em tempo real -->
+          <div class="row mt-3 text-center">
+            <div class="col-6 border-end"><strong>Palavras:</strong> <span id="wordCount">0</span></div>
+            <div class="col-6"><strong>Caracteres:</strong> <span id="charCount">0</span></div>
+            <div class="col-12 mt-2"><strong>Linhas:</strong> <span id="lineCount">0</span></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- MODAL 4: CALCULADORA IP -->
+  <div class="modal fade" id="modalIP" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered">
+      <div class="modal-content">
+        <!-- Cabeçalho do modal -->
+        <div class="modal-header">
+          <h5><i class="bi bi-wifi"></i> Calculadora IP / Info rede</h5>
+          <button class="btn-close btn-close-white" data-bs-dismiss="modal"></button>
+        </div>
+        <!-- Corpo do modal -->
+        <div class="modal-body">
+          <!-- Campo para endereço IP -->
+          <label>Endereço IP (IPv4):</label>
+          <input type="text" class="form-control" id="ipAddress" placeholder="ex: 192.168.1.1" value="192.168.1.1">
+          <!-- Campo para máscara CIDR -->
+          <label class="mt-2">Máscara CIDR:</label>
+          <input type="number" class="form-control" id="cidrMask" min="0" max="32" value="24">
+          <!-- Botão para analisar rede -->
+          <button class="btn btn-primary mt-3 w-100" id="calcIPBtn">Analisar Rede</button>
+          <!-- Resultado da análise -->
+          <div id="ipResult" class="mt-3 small text-success-emphasis bg-dark p-2 rounded">Preencha os campos e clique para ver informações.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== SCRIPTS ==================== -->
+  <!-- Bootstrap JS (necessário para os modais e menu mobile) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+  <!-- JavaScript personalizado -->
+  <script src="script.js"></script>
+</body>
+</html>
